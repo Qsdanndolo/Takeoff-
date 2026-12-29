@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jasir BQ &amp; Material Schedule Generator — Kenya</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.sheetjs.com/xlsx-0.20.1/package/dist/xlsx.full.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf-autotable/3.8.2/jspdf.plugin.autotable.min.js"></script>
+</head>
+<body>
+  <header class="app-header no-print">
+    <div class="header-inner">
+      <div class="brand" onclick="switchTab('home')" title="Back to Front Page">
+        <div class="brand-badge">JC</div>
+        <div>
+          <h1>BQ &amp; Material Schedule Generator</h1>
+          <p class="subtitle">Jasir Contractors &bull; Lari AHP &amp; Kenya Take-Off System</p>
+        </div>
+      </div>
+      <div class="header-actions">
+        <button class="btn btn-ghost" id="btnNewProject">+ New Project</button>
+        <button class="btn btn-accent" id="btnSaveProject">Save Project</button>
+      </div>
+    </div>
+  </header>
+
+  <nav class="tab-nav no-print" id="tabNav">
+    <div class="tab-inner">
+      <button class="tab-btn active" data-tab="home">Front Page</button>
+      <button class="tab-btn" data-tab="
